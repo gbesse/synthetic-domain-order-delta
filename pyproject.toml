@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-domain-order-delta"
+version = "0.1.0a1"
+description = "FR: Repérer les inversions d’ordre de catégories ordinales | EN: Find ordering inversions in ordinal categories | ES: Detectar inversiones de orden en categorías ordinales"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+synthetic-domain-order-delta = "synthetic_domain_order_delta.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["synthetic_domain_order_delta*"]

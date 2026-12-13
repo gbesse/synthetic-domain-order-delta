@@ -1,0 +1,12 @@
+{
+  "baseline": [
+    "low",
+    "med",
+    "high"
+  ],
+  "generated": [
+    "high",
+    "low",
+    "unrated"
+  ]
+}
